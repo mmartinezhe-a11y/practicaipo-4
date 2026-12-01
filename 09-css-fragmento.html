@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El botó «Llegir l’article» - Pràctica 4 d’IPO</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <nav class="navigation" aria-label="Navegació">
+    <a href="08-figma-a-css.html">← Anterior</a>
+    <span class="page-number">9 / 12</span>
+    <a class="next" href="10-dificultades.html">Següent →</a>
+  </nav>
+  <main class="slide roomy">
+    <h1>El botó «Llegir l’article»</h1>
+    <div class="split equal cta-layout">
+      <section class="button-demo stack">
+        <p class="lead">La classe <code>.enllac-destacat</code> s’aplica a l’enllaç que obre la notícia principal.</p>
+        <div class="code-panel">
+          <h2>HTML amb la classe</h2>
+          <pre><code>&lt;a class="enllac-destacat"
+   href="02_article.html"&gt;
+  Llegir l’article →
+&lt;/a&gt;</code></pre>
+        </div>
+        <div class="button-result">
+          <span>Resultat:</span>
+          <span class="button-example">Llegir l’article →</span>
+        </div>
+      </section>
+      <div class="code-panel">
+        <h2>CSS del botó</h2>
+        <pre><code>.enllac-destacat {
+  display: inline-block;
+  padding: .625rem 1.25rem;
+  border-radius: 999px;
+  background: #1478ef;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}</code></pre>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

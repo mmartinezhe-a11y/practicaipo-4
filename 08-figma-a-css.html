@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De Figma a CSS - Pràctica 4 d’IPO</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <nav class="navigation" aria-label="Navegació">
+    <a href="07-html.html">← Anterior</a>
+    <span class="page-number">8 / 12</span>
+    <a class="next" href="09-css-fragmento.html">Següent →</a>
+  </nav>
+  <main class="slide css-slide">
+    <h1>De Figma a CSS</h1>
+    <div class="split equal css-layout">
+      <section class="style-board">
+        <h2>Tipografia i paleta del blog</h2>
+        <table class="type-table">
+          <tbody>
+            <tr><th scope="row">Lora Bold</th><td>Titular destacat</td></tr>
+            <tr><th scope="row">Inter</th><td>Text i controls</td></tr>
+          </tbody>
+        </table>
+        <ul class="palette">
+          <li><span class="swatch cream"></span><strong>Fons</strong><code>#FFFDF8</code></li>
+          <li><span class="swatch ink"></span><strong>Text</strong><code>#17202D</code></li>
+          <li><span class="swatch accent"></span><strong>Accions</strong><code>#1478EF</code></li>
+        </ul>
+      </section>
+      <div class="code-panel">
+        <h2>Exemple de CSS per al blog</h2>
+        <pre><code>body {
+  font-family: Inter, sans-serif;
+  background: #fffdf8;
+  color: #17202d;
+}
+h1 { font: 700 3rem Lora, serif; }
+.enllac-destacat { background: #1478ef; }</code></pre>
+      </div>
+    </div>
+    <p class="note"><strong>CSS de la presentació:</strong> un sol <code>style.css</code> defineix els colors i distribueix text i captures amb Grid.</p>
+  </main>
+</body>
+</html>
